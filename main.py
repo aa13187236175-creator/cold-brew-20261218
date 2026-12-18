@@ -3,8 +3,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "60g coarse-ground coffee + 500g cold water in a jar; stir, steep 14h "
-    "at room temp, filter twice. Dilute 1:2 with water or milk. Secret: "
+    "60g coarse coffee + 500g cold water in a jar; stir, steep 14h at "
+    "room temp, filter twice through paper. Dilute 1:2 water/milk. Secret: "
     "a pinch of salt kills bitterness."
 )
 
